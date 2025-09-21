@@ -33,6 +33,7 @@ export default function Home() {
       });
 
       document.addEventListener("click", () => {
+
         menu.classList.remove("show");
       });
     }

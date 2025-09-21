@@ -27,6 +27,7 @@ const Navbar = () => {
             Daftar Saya
           </Link>
           <a href="/CrudApp">Crudapp</a>
+          <a href="/Api">Api</a>
           <Link to="/login" style={{ color: "#fff", marginRight: "10px" }}>
             Login
           </Link>
